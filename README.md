@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Ingrid</h1>
 <h3 align="center">Physicist | Frontend Developer | UI/UX Enthusiast</h3>
 
-- 🌱 I’m currently learning **Angular architecture, UI/UX design and backend development with Node.js / NestJS**
+- 🌱 Currently expanding my skills in **UI/UX design and backend development with Node.js / NestJS**, and continuously learning about **modern frontend technologies and architecture**.
 
 - 💬 Ask me about **Angular, React, JavaScript, TypeScript and frontend architecture**
 
